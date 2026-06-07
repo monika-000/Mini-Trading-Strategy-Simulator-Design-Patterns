@@ -1,0 +1,1 @@
+# Mini-Trading-Strategy-Simulator-Design-Patterns
